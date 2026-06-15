@@ -1,0 +1,38 @@
+services:
+  - type: web
+    name: rc-imports-pix-bot
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: 22.16.0
+      - key: NODE_ENV
+        value: production
+      - key: DISCORD_BOT_TOKEN
+        sync: false
+      - key: DISCORD_APPLICATION_ID
+        value: "1515947795553583175"
+      - key: DISCORD_GUILD_ID
+        value: "1515906783309336598"
+      - key: CLIENT_ROLE_ID
+        value: "1515940356787798167"
+      - key: PAYMENT_CHANNEL_ID
+        value: "1515940387704016896"
+      - key: LOG_CHANNEL_ID
+        value: "1515955379568119918"
+      - key: BOT_OWNER_ID
+        value: "1133223777812103188"
+      - key: CASHINPAY_API_KEY
+        sync: false
+      - key: CASHINPAY_WEBHOOK_SECRET
+        sync: false
+      - key: PRODUCT_NAME
+        value: Acesso RC Imports
+      - key: PRODUCT_PRICE
+        value: "23.50"
+      - key: STORE_NAME
+        value: RC Imports

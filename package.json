@@ -1,0 +1,22 @@
+{
+  "name": "rc-imports-cashinpay-render",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Bot Discord com PIX CashinPay, webhook, cargo automático, DM e logs, preparado para Render Free.",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "check": "node --check src/index.js && node --check src/config.js && node --check src/cashinpay.js"
+  },
+  "dependencies": {
+    "discord.js": "14.26.4",
+    "dotenv": "17.4.2",
+    "express": "5.2.1",
+    "qrcode": "1.5.4"
+  }
+}
